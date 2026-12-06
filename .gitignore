@@ -1,0 +1,9 @@
+bin/
+*.prg
+*.iq
+*.der
+*.pem
+.DS_Store
+
+# Saved watch logs (contain car details)
+watch-log.txt
