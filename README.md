@@ -207,6 +207,12 @@ unlock, lock, keyless drive and car status work. Other Garmin models need their 
 and firmware are untested. Issues and pull requests with results from other watches and cars
 are welcome.
 
+## Support
+
+Tesla Key is free and open source. If it got you into your car on a dead phone, you can say
+thanks with a coffee: [ko-fi.com/gerasghulyan](https://ko-fi.com/gerasghulyan). A ⭐ on GitHub
+helps others find it too.
+
 ## Credits and licence
 
 - The protocol follows Tesla's open-source
