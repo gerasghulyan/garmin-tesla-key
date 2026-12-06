@@ -3,8 +3,11 @@ import Toybox.Lang;
 import Toybox.WatchUi;
 
 // Drawing helpers shared by the custom views. Instinct watches reserve a round
-// "subscreen" in the top-right corner, so content starts below it.
+// "subscreen" in the top-right corner, so content starts below it, clear of its ring.
 module Ui {
+
+    // The subscreen's bezel ring reaches a few pixels below its bounds and clipped the first line.
+    const SUBSCREEN_MARGIN = 8;
 
     function clear(dc as Graphics.Dc) as Void {
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
@@ -15,7 +18,7 @@ module Ui {
         if (WatchUi has :getSubscreen) {
             var subscreen = WatchUi.getSubscreen();
             if (subscreen != null) {
-                return subscreen.y + subscreen.height;
+                return subscreen.y + subscreen.height + SUBSCREEN_MARGIN;
             }
         }
         return dc.getHeight() / 6;

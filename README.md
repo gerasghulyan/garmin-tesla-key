@@ -4,6 +4,12 @@
 > "Tesla" and "Garmin" are their owners' trademarks. This is a car key: use it at your own risk,
 > keep your key card or phone key as a backup, and read [Security notes](#security-notes).
 
+<p align="center">
+  <img src="docs/tesla-key-home.png" alt="Tesla Key home screen: START unlocks, UP locks" width="300">
+  <img src="docs/tesla-key-unlocked.png" alt="Tesla Key after unlocking: OK, Unlocked" width="300">
+</p>
+<p align="center"><sub>The app's screens on an Instinct 3 Solar, rendered from its layout with Garmin's own fonts.</sub></p>
+
 A Connect IQ watch app that turns the watch into a Bluetooth key for a Tesla.
 It talks to the car directly, the same way the Tesla phone key does, so it works
 when your phone is off or dead. No phone, internet, Tesla account or third-party
@@ -25,6 +31,8 @@ code (`tools/vehicle-check`), and the watch keeps its private key to itself. No 
 connection, Tesla account or third-party server is involved.
 
 ## How it works
+
+![The watch talks to the car directly over Bluetooth; no phone, internet or Tesla servers are involved](docs/how-it-works.svg)
 
 The app implements Tesla's published vehicle-command protocol
 ([teslamotors/vehicle-command](https://github.com/teslamotors/vehicle-command),

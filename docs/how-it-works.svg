@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Tesla Key: the watch talks to the car directly over Bluetooth</title>
+  <rect width="760" height="300" rx="14" fill="#ffffff"/>
+
+  <!-- Watch -->
+  <rect x="30" y="60" width="200" height="150" rx="16" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+  <text x="130" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Garmin watch</text>
+  <text x="130" y="118" text-anchor="middle" font-size="14" fill="#374151">Tesla Key app</text>
+  <text x="130" y="146" text-anchor="middle" font-size="13" fill="#4b5563">private key never</text>
+  <text x="130" y="164" text-anchor="middle" font-size="13" fill="#4b5563">leaves the watch</text>
+  <text x="130" y="192" text-anchor="middle" font-size="13" fill="#4b5563">START = unlock · UP = lock</text>
+
+  <!-- Link -->
+  <line x1="240" y1="135" x2="520" y2="135" stroke="#ea580c" stroke-width="3"/>
+  <polygon points="520,135 506,127 506,143" fill="#ea580c"/>
+  <polygon points="240,135 254,127 254,143" fill="#ea580c"/>
+  <text x="380" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#9a3412">Bluetooth LE, a few metres</text>
+  <text x="380" y="160" text-anchor="middle" font-size="13" fill="#374151">ECDH session · AES-GCM encrypted</text>
+  <text x="380" y="178" text-anchor="middle" font-size="13" fill="#374151">signed by the car · counter + expiry</text>
+
+  <!-- Car -->
+  <rect x="530" y="60" width="200" height="150" rx="16" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+  <text x="630" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Tesla</text>
+  <text x="630" y="118" text-anchor="middle" font-size="14" fill="#374151">vehicle security (VCSEC)</text>
+  <text x="630" y="146" text-anchor="middle" font-size="13" fill="#4b5563">accepts only keys</text>
+  <text x="630" y="164" text-anchor="middle" font-size="13" fill="#4b5563">approved with the key card</text>
+
+  <!-- Not involved -->
+  <text x="380" y="240" text-anchor="middle" font-size="14" fill="#6b7280">Not involved:</text>
+  <g font-size="14" fill="#6b7280" text-anchor="middle">
+    <text x="250" y="266">phone</text>
+    <text x="380" y="266">internet</text>
+    <text x="510" y="266">Tesla account / servers</text>
+  </g>
+  <g stroke="#dc2626" stroke-width="2">
+    <line x1="226" y1="261" x2="274" y2="261"/>
+    <line x1="350" y1="261" x2="410" y2="261"/>
+    <line x1="432" y1="261" x2="588" y2="261"/>
+  </g>
+</svg>
